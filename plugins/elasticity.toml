@@ -1,0 +1,19 @@
+name = "elasticity"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/elasticityKernel.git'
+sourceDir = "${HOME}/Dropbox/easifem/elasticityKernel"
+installDir = "${HOME}/.easifem/install/elasticity/"
+# buildType = "Debug"
+buildSharedLibs = true
+buildStaticLibs = true
+libName = "easifemElasticity"
+targetName = "easifemElasticity"
+projectName = "easifemElasticity"
+
+runtest = true
+license = "GPL3"
+# buildOptions = [ "-D USE_GMSH_SDK:BOOL=ON"]
+# buildOptions = ["-D USE_CATALYST:BOOL=ON"]  # catalyst is enabled in classes
+
+dependencies = ["classes"]

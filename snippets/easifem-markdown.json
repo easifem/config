@@ -237,11 +237,36 @@
       "</Tabs>"
     ]
   },
+  "inline code": {
+    "prefix": "inline code",
+    "description": "inline code fence",
+    "body": [
+      "`${0}`"
+    ]
+  },
+  "code": {
+    "prefix": "code",
+    "description": "code fence",
+    "body": [
+      "```${1:language}",
+      "${0}",
+      "```"
+    ]
+  },
+  "julia": {
+    "prefix": "julia",
+    "description": "julia code fence",
+    "body": [
+      "```julia",
+      "${0}",
+      "```"
+    ]
+  },
   "go": {
     "prefix": "go",
     "description": "go code fence",
     "body": [
-      "```bash",
+      "```go",
       "${0}",
       "```"
     ]
@@ -295,11 +320,10 @@
   },
   "note": {
     "prefix": "note",
-    "description": "note block",
+    "description": "note for docusaurus",
     "body": [
       ":::note $1",
-      "$0",
-      ":::"
+      "$0"
     ]
   },
   "abstract": {
@@ -356,14 +380,6 @@
     "description": "danger for docusaurus",
     "body": [
       ":::danger $1",
-      "$0"
-    ]
-  },
-  "note": {
-    "prefix": "note",
-    "description": "note for docusaurus",
-    "body": [
-      ":::note $1",
       "$0"
     ]
   },

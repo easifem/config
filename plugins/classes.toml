@@ -2,8 +2,8 @@ name = "classes"
 isActive = true
 buildSystem = "cmake"
 git = 'github.com/easifem/classes.git'
-sourceDir = "${HOME}/Dropbox/easifem/easifem-classes/"
-buildType = "Debug"
+sourceDir = "${HOME}/Dropbox/easifem/classes/"
+# buildType = "Debug"
 buildSharedLibs = true
 buildStaticLibs = false
 libName = "easifemClasses"
@@ -18,7 +18,10 @@ license = "GPL3"
 
 # cmakePrefixPath=["${HOME}/.easifem/easifem/install/base/"]
 
-buildOptions = [ "-D USE_GMSH_SDK:BOOL=ON", "-D USE_LIS:BOOL=ON"]
+buildOptions = [
+  "-D USE_GMSH_SDK:BOOL=ON",
+  "-D USE_LIS:BOOL=ON",
+  "-D USE_CATALYST:BOOL=ON",
+]
 
 dependencies = ["base"]
-

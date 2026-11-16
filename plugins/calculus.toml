@@ -1,0 +1,17 @@
+name = "calculus"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/easiCalculus.git'
+sourceDir = "${HOME}/Dropbox/easifem/easiCalculus"
+installDir = "${HOME}/.easifem/install/easiCalculus/"
+# buildType = "Debug"
+buildSharedLibs = true
+buildStaticLibs = true
+libName = "easiCalculus"
+targetName = "easiCalculus"
+projectName = "easiCalculus"
+
+runtest = true
+license = "GPL3"
+
+dependencies = ["base"]

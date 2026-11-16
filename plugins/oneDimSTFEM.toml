@@ -1,0 +1,18 @@
+name = "oneDimSTFEM"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/oneDimSTFEM.git'
+sourceDir = "${HOME}/Dropbox/easifem/oneDimSTFEM"
+installDir = "${HOME}/.easifem/install/oneDimSTFEM/"
+# buildType = "Debug"
+buildSharedLibs = true
+buildStaticLibs = true
+libName = "easifemOneDimSTFEM"
+targetName = "easifemOneDimSTFEM"
+projectName = "easifemOneDimSTFEM"
+
+runtest = true
+license = "GPL3"
+# buildOptions = [ "-D USE_GMSH_SDK:BOOL=ON"]
+
+dependencies = ["classes"]

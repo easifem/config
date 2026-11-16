@@ -1,0 +1,17 @@
+name = "sdof"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/sdof.git'
+sourceDir = "${HOME}/Dropbox/easifem/sdof"
+installDir = "${HOME}/.easifem/install/sdof/"
+# buildType = "Debug"
+buildSharedLibs = true
+buildStaticLibs = true
+libName = "easifemSDOF"
+targetName = "easifemSDOF"
+projectName = "easifemSDOF"
+
+runtest = true
+license = "GPL3"
+
+dependencies = ["classes"]

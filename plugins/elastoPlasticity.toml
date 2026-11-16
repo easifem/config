@@ -1,0 +1,17 @@
+name = "elastoPlasticity"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/elastoPlasticityKernel.git'
+sourceDir = "${HOME}/Dropbox/easifem/elastoPlasticityKernel"
+installDir = "${HOME}/.easifem/install/elastoPlasticity/"
+# buildType = "Debug"
+buildSharedLibs = true
+buildStaticLibs = true
+libName = "easifemElastoPlasticity"
+targetName = "easifemElastoPlasticity"
+projectName = "easifemElastoPlasticity"
+
+runtest = true
+license = "GPL3"
+
+dependencies = ["classes"]

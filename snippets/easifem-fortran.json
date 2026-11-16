@@ -62,20 +62,28 @@
       "$0"
     ]
   },
-  "ia": {
-    "prefix": "ia",
-    "body": "INTEGER( I4B ), ALlOCATABLE :: $0",
-    "description": "Integer allocatable :: "
+  "breakline": {
+    "prefix": "bl",
+    "description": "[b]reak the [l]ine",
+    "body": [
+      " &",
+      "$0"
+    ]
   },
-  "ip": {
-    "prefix": "ip",
-    "body": "INTEGER( I4B ), PARAMETER :: $0",
-    "description": "integer parameter :: "
+  "logical": {
+    "prefix": "logi",
+    "description": "logical",
+    "body": "LOGICAL( LGT ) :: $0"
   },
-  "rp": {
-    "prefix": "rp",
-    "body": "REAL(DFP), PARAMETER :: $0",
-    "description": "real parameter :: "
+  "lp": {
+    "prefix": "lp",
+    "description": "logical parameter",
+    "body": "LOGICAL( LGT ), PARAMETER :: $0"
+  },
+  "la": {
+    "prefix": "la",
+    "description": "logical allocatable",
+    "body": "LOGICAL( LGT ), ALLOCATABLE :: $0"
   },
   "loi": {
     "prefix": "loi",
@@ -107,10 +115,25 @@
     "body": "LOGICAL(LGT), INTENT(INOUT) :: ",
     "description": "logical inout"
   },
+  "int": {
+    "prefix": "int",
+    "body": "INTEGER(I4B) ",
+    "description": "Integer"
+  },
   "ioi": {
     "prefix": "ioi",
     "body": "INTEGER( I4B ), OPTIONAL, INTENT(IN) :: ",
     "description": "real optional in"
+  },
+  "ia": {
+    "prefix": "ia",
+    "body": "INTEGER( I4B ), ALlOCATABLE :: $0",
+    "description": "Integer allocatable :: "
+  },
+  "ip": {
+    "prefix": "ip",
+    "body": "INTEGER( I4B ), PARAMETER :: $0",
+    "description": "integer parameter :: "
   },
   "ii": {
     "prefix": "ii",
@@ -147,6 +170,11 @@
     "body": "REAL(DFP) ",
     "description": "real"
   },
+  "rp": {
+    "prefix": "rp",
+    "body": "REAL(DFP), PARAMETER :: $0",
+    "description": "real parameter :: "
+  },
   "ra": {
     "prefix": "ra",
     "body": "REAL( DFP ), ALLOCATABLE :: $1",
@@ -182,11 +210,6 @@
     "body": "REAL( DFP ), INTENT(INOUT) :: ",
     "description": "real inout"
   },
-  "logical": {
-    "prefix": "logi",
-    "description": "logical",
-    "body": "LOGICAL( LGT ) $0"
-  },
   "modpuresub": {
     "prefix": "mps",
     "description": "module pure subroutine",
@@ -203,18 +226,28 @@
     "prefix": "note",
     "description": "note ",
     "body": [
-      "!@note",
-      "! \t$0",
-      "!@endnote"
+      "! NOTE: $0"
     ]
   },
   "todo": {
     "prefix": "todo",
     "description": "todo ",
     "body": [
-      "!@todo",
-      "! \t$0",
-      "!@endtodo"
+      "! TODO: $0"
+    ]
+  },
+  "bug": {
+    "prefix": "bug",
+    "description": "bug note ",
+    "body": [
+      "! BUG: $0"
+    ]
+  },
+  "warning": {
+    "prefix": "warn",
+    "description": "warn note ",
+    "body": [
+      "! WARN: $0"
     ]
   },
   "intro": {
@@ -229,8 +262,8 @@
     "prefix": "vikas",
     "description": "vikas",
     "body": [
-      "!> author: Vikas Sharma, Ph. D.",
-      "! date: \t",
+      "!> author: Vikas Sharma, Ph.D.",
+      "! date: ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}",
       "! summary: \t"
     ]
   },
@@ -239,8 +272,15 @@
     "description": "shion",
     "body": [
       "!> author: Shion Shimizu",
-      "! date: \t",
+      "! date: ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}",
       "! summary: \t"
+    ]
+  },
+  "update": {
+    "prefix": "update",
+    "description": "update date",
+    "body": [
+      "! update: ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}"
     ]
   },
   "szaghi": {
@@ -328,6 +368,16 @@
     "description": "class",
     "body": "CLASS( $0 )"
   },
+  "ca": {
+    "prefix": "ca",
+    "description": "class allocatable",
+    "body": "CLASS($1), ALLOCATABLE :: $0"
+  },
+  "cp": {
+    "prefix": "cp",
+    "description": "class pointer",
+    "body": "CLASS($1), POINTER :: $0"
+  },
   "ci": {
     "prefix": "ci",
     "description": "class intent in",
@@ -384,6 +434,15 @@
       "!----------------------------------------------------------------------------",
       "!                                                                 $0",
       "!----------------------------------------------------------------------------"
+    ]
+  },
+  "shorterline": {
+    "prefix": "sline",
+    "description": ".........",
+    "body": [
+      "!----------------------------------",
+      "!                                $0",
+      "!----------------------------------"
     ]
   },
   "procedure": {
@@ -480,19 +539,26 @@
     ]
   },
   "warn": {
-    "prefix": "warn",
-    "description": "Raise warning",
+    "prefix": "rw",
+    "description": "[R]aise [w]arning",
     "body": [
       "CALL e%RaiseWarning(modName //'::'//myName// ' - '// &",
       "\t& '$0')"
     ]
   },
-  "debug": {
-    "prefix": "debug",
+  "debugerr": {
+    "prefix": "debugerr",
     "description": "Raise debug",
     "body": [
       "CALL e%RaiseDebug(modName //'::'//myName// ' - '// &",
       "\t& '$0')"
+    ]
+  },
+  "debug": {
+    "prefix": "debug",
+    "description": "debug",
+    "body": [
+      "IF (debug) "
     ]
   },
   "ifpresent": {
@@ -627,6 +693,11 @@
     "body": "CHARACTER(${1:*}), OPTIONAL, INTENT(INOUT) :: $0",
     "description": "Character"
   },
+  "cha": {
+    "prefix": "cha",
+    "body": "CHARACTER(:), allocatable :: $0",
+    "description": "Allocatable character"
+  },
   "close": {
     "prefix": "close",
     "body": "CLOSE(UNIT=${1:iounit}, IOSTAT=${2:ios}${3:, STATUS=\"delete\"})\n IF ($2 /= 0) STOP \"Error closing file unit $1\"\n",
@@ -664,8 +735,23 @@
   },
   "do": {
     "prefix": "do",
-    "body": "do${1: ${2:i} = ${3:1}, ${4:100}, ${5:1}}\n\t$0\nend do",
-    "description": "do"
+    "body": "DO \n\t$0\nEND DO",
+    "description": "do without iterata"
+  },
+  "doi": {
+    "prefix": "doi",
+    "body": "DO ${1:ii} = ${2:1}, ${3:100}\n\t$0\nEND DO",
+    "description": "do with iterata ii"
+  },
+  "doj": {
+    "prefix": "doj",
+    "body": "DO ${1:jj} = ${2:1}, ${3:100}\n\t$0\nEND DO",
+    "description": "do with iterata jj"
+  },
+  "dok": {
+    "prefix": "dok",
+    "body": "DO ${1:kk} = ${2:1}, ${3:100}\n\t$0\nEND DO",
+    "description": "do with iterata kk"
   },
   "dot": {
     "prefix": "dot",
@@ -757,11 +843,6 @@
     "prefix": "inq",
     "body": "inquire(unit=${1:iounit}, opened=${2:ioopen}, name=${3:filename}, action=${4:ioaction})",
     "description": "Inquire (by Unit)"
-  },
-  "int": {
-    "prefix": "int",
-    "body": "INTEGER(I4B) ",
-    "description": "Integer"
   },
   "interf": {
     "prefix": "interf",
@@ -888,6 +969,16 @@
     "body": "type(${1:type name}) :: ",
     "description": "Quick Custom Type"
   },
+  "tp": {
+    "prefix": "tp",
+    "body": "type(${1:type name}), Pointer :: ",
+    "description": "Type"
+  },
+  "ta": {
+    "prefix": "ta",
+    "body": "type(${1:type name}), ALLOCATABLE :: ",
+    "description": "allocatable Type"
+  },
   "ti": {
     "prefix": "ti",
     "body": "type(${1:type name}), INTENT(IN) :: ",
@@ -980,7 +1071,7 @@
   },
   "sel": {
     "prefix": "sel",
-    "body": "select case ($1:variable)\n\tcase ($2:values)\n\t\t$0\nend select",
+    "body": "select case ($1)\n\tcase ($2)\n\t\t$0\n\tcase default \nend select",
     "description": "select case"
   },
   "size": {
@@ -1172,7 +1263,7 @@
   "easifemBase": {
     "prefix": "eb",
     "description": "use easifemBase",
-    "body": "USE easifemClasses"
+    "body": "USE easifemBase"
   },
   "easifemBaseOnly": {
     "prefix": "ebo",
@@ -1183,5 +1274,15 @@
     "prefix": "uo",
     "description": "use statement with only",
     "body": "USE ${1:libname}, ONLY: $0"
+  },
+  "Only": {
+    "prefix": "o",
+    "description": "only",
+    "body": "ONLY: $0"
+  },
+  "pointer": {
+    "prefix": "zl",
+    "description": "pointer symbol",
+    "body": " => "
   }
 }

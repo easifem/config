@@ -1,0 +1,17 @@
+name = "oneDimLayeredMedia"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/oneDimLayeredMedia.git'
+sourceDir = "${HOME}/Dropbox/easifem/oneDimLayeredMedia"
+installDir = "${HOME}/.easifem/install/oneDimLayeredMedia/"
+# buildType = "Debug"
+buildSharedLibs = true
+buildStaticLibs = true
+libName = "easifemOneDimLayeredMedia"
+targetName = "easifemOneDimLayeredMedia"
+projectName = "easifemOneDimLayeredMedia"
+
+runtest = true
+license = "GPL3"
+
+dependencies = ["classes"]

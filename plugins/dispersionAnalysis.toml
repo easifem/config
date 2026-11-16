@@ -1,0 +1,17 @@
+name = "dispersionAnalysis"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/dispersionAnalysis.git'
+sourceDir = "${HOME}/Dropbox/easifem/dispersionAnalysis"
+installDir = "${HOME}/.easifem/install/dispersionAnalysis/"
+# buildType = "Debug"
+buildSharedLibs = true
+buildStaticLibs = true
+libName = "easifemDispersionAnalysis"
+targetName = "easifemDispersionAnalysis"
+projectName = "easifemDispersionAnalysis"
+
+runtest = true
+license = "GPL3"
+
+dependencies = ["classes"]
