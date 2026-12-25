@@ -1,12 +1,21 @@
-envName="dev"
+envName = "dev"
 
 [dev]
 buildDir = "${HOME}/.easifem/easifem/build/"
-installDir= "${HOME}/.easifem/easifem/install/"
-sourceDir= "${HOME}/.easifem/easifem/src/"
-lintDir= "${HOME}/.easifem/easifem/lint/"
-buildType = "Debug" # "Release", "Both"
+installDir = "${HOME}/.easifem/easifem/install/"
+sourceDir = "${HOME}/.easifem/easifem/src/"
+lintDir = "${HOME}/.easifem/easifem/lint/"
+buildType = "Debug"                              # "Release", "Both"
 buildSharedLibs = true
 buildStaticLibs = false
 buildSystem = "cmake"
 
+[release]
+buildDir = "${HOME}/.easifem/easifem/build/"
+installDir = "${HOME}/.easifem/easifem/install/"
+sourceDir = "${HOME}/.easifem/easifem/src/"
+lintDir = "${HOME}/.easifem/easifem/lint/"
+buildType = "Release"                            # "Release", "Both"
+buildSharedLibs = true
+buildStaticLibs = false
+buildSystem = "cmake"
