@@ -23,13 +23,8 @@ After that reload the fish.
 - edoc 
 - erun 
 - etest
-- baseBuild
-- baseInstall
-- classBuild
-- classInstall
 - evim
 - egreet
-- erebuild
 
 
 ## TODO 
