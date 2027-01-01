@@ -1,0 +1,27 @@
+name = "classesRelease"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/classes.git'
+sourceDir = "${HOME}/Dropbox/easifem/classes/"
+# buildDir = "${HOME}/.easifem/easifem/build/classes/"
+# installDir = "${HOME}/.easifem/easifem/install/classes/"
+buildType = "Release"
+buildSharedLibs = true
+buildStaticLibs = false
+libName = "easifemClasses"
+targetName = "easifemClasses"
+projectName = "easifemClasses"
+
+param.MAX_NODE_TO_NODE = 256
+param.MAX_NODE_TO_ELEM = 128
+
+runtest = true
+license = "GPL3"
+
+# cmakePrefixPath=["${HOME}/.easifem/easifem/install/base/"]
+
+buildOptions = ["-D USE_LIS:BOOL=ON", "-D USE_GMSH_SDK:BOOL=ON"]
+
+# "-DCMAKE_Fortran_COMPILER=/opt/homebrew/bin/gfortran-15",
+
+dependencies = ["base"]

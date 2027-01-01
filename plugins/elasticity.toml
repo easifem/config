@@ -13,5 +13,6 @@ runtest = true
 license = "GPL3"
 
 # buildOptions = [ "-D USE_GMSH_SDK:BOOL=ON"]
+buildOptions = ["-D CMAKE_EXPORT_COMPILE_COMMANDS:BOOL=ON"]
 
 dependencies = ["classes"]

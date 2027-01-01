@@ -1,13 +1,13 @@
 name = "base"
 buildSystem = "cmake"
 isActive = true
-git = 'github.com/easifem/base.git'
+git = "github.com/easifem/base.git"
 sourceDir = "${HOME}/Dropbox/easifem/base/"
 # buildDir = "${HOME}/.easifem/easifem/build/base/"
 # installDir = "${HOME}/.easifem/easifem/install/base/"
 buildType = "Debug"
 # buildType = "Release"
-# buildType = "Both" 
+# buildType = "Both"
 buildSharedLibs = true
 buildStaticLibs = false
 usePreset = true
@@ -17,21 +17,20 @@ projectName = "easifemBase"
 
 intSize = 32        # Default integer size
 realSize = 64       # default real size
-maxNNE = 128        # maximum number of nodes in an element to consider 
+maxNNE = 128        # maximum number of nodes in an element to consider
 maxNodeToNode = 128 # maximum number of node to nodes.
 maxNodeToElem = 128 # maximum number of node to element.
 
 runtest = true
 license = "GPL3"
 buildOptions = [
+  "-D CMAKE_EXPORT_COMPILE_COMMANDS:BOOL=ON",
   "-D USE_OPENMP:BOOL=ON",
   "-D USE_PLPLOT:BOOL=OFF",
   "-D USE_BLAS95:BOOL=ON",
   "-D USE_LAPACK95:BOOL=ON",
   "-D USE_FFTW:BOOL=ON",
   "-D USE_GTK:BOOL=OFF",
-  "-D USE_ARPACK:BOOL=ON",
-  "-D USE_PARPACK:BOOL=OFF",
   "-D USE_SUPERLU:BOOL=ON",
   "-D USE_LIS:BOOL=ON",
   "-D USE_MPI:BOOL=ON",
@@ -41,12 +40,10 @@ buildOptions = [
   "-D USE_INT32:BOOL=ON",
   "-D USE_REAL64:BOOL=ON",
   "-D USE_COLORDISP:BOOL=OFF",
-  "-DCMAKE_Fortran_COMPILER=/opt/homebrew/bin/gfortran-15",
 ]
-
+# "-DCMAKE_Fortran_COMPILER=/opt/homebrew/bin/gfortran-15",
 
 dependencies = [
-  "arpack",
   "sparsekit",
   "superlu",
   "lis",

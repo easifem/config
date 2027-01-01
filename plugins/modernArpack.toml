@@ -1,0 +1,16 @@
+name = "modernArpack"
+isActive = true
+buildSystem = "cmake"
+git = 'github.com/easifem/modernArpack.git'
+sourceDir = "${HOME}/Dropbox/easifem/modernArpack"
+buildType = "Debug"
+buildSharedLibs = true
+buildStaticLibs = false
+libName = "easifemModernArpack"
+targetName = "easifemModernArpack"
+projectName = "easifemModernArpack"
+runtest = true
+license = "GPL3"
+buildOptions = ["-D CMAKE_EXPORT_COMPILE_COMMANDS:BOOL=ON"]
+
+dependencies = ["base"]
