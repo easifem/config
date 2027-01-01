@@ -13,6 +13,6 @@ projectName = "easifemSDOF"
 runtest = true
 license = "GPL3"
 
-buildOptions = ["-DCMAKE_Fortran_COMPILER=/opt/homebrew/bin/gfortran-15"]
+# buildOptions = ["-DCMAKE_Fortran_COMPILER=/opt/homebrew/bin/gfortran-15"]
 
 dependencies = ["classes"]
